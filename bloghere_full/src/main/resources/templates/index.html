@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>BlogHere | Home</title>
+    <style>
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(-45deg,#f7cac9,#92a8d1,#ffb347,#ffcc33);
+            background-size: 400% 400%;
+            animation: gradientShift 10s ease infinite;
+            color: #333;
+            overflow-x: hidden;
+        }
+        header {
+            background: rgba(0,0,0,0.75);
+            color: white;
+            padding: 16px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+            position: sticky;
+            top: 0;
+        }
+        .nav-container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover { color: #ffd369; }
+        .hero {
+            text-align: center;
+            padding: 100px 20px 80px;
+            position: relative;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            color: white;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+        }
+        .hero p {
+            color: #f2f2f2;
+            font-size: 1.2rem;
+        }
+        .cta a {
+            display: inline-block;
+            margin: 20px 10px 0;
+            background: #ff7b00;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: transform 0.2s, background 0.3s;
+        }
+        .cta a:hover {
+            background: #ff9900;
+            transform: scale(1.05);
+        }
+        .float-icon {
+            position: absolute;
+            width: 60px;
+            opacity: 0.2;
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%,100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .features {
+            max-width: 900px;
+            margin: 60px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+            gap: 20px;
+        }
+        .feature {
+            background: rgba(255,255,255,0.9);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+        .feature:hover { transform: translateY(-6px); }
+        .feature img { width: 80px; height: 80px; margin-bottom: 10px; }
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: rgba(0,0,0,0.8);
+            color: #ccc;
+            margin-top: 80px;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="nav-container">
+        <h2><a th:href="@{/}" style="color:white;">BlogHere</a></h2>
+        <nav>
+            <a th:href="@{/posts}">Posts</a>
+            <a th:href="@{/register}">Register</a>
+            <a th:href="@{/login}">Login</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <img class="float-icon" src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" style="left:10%;top:20%;">
+    <img class="float-icon" src="https://cdn-icons-png.flaticon.com/512/992/992700.png" style="right:15%;top:30%;animation-delay:2s;">
+    <h1>Welcome to <span style="color:#ffd369;">BlogHere</span></h1>
+    <p>Share your thoughts, inspire others, and be part of our creative community.</p>
+    <div class="cta">
+        <a th:href="@{/posts}">Start Reading</a>
+        <a th:href="@{/register}" style="background:#222;">Join Now</a>
+    </div>
+</section>
+
+<section class="features">
+    <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Write">
+        <h3>Write Freely</h3>
+        <p>Express your ideas easily with our simple editor.</p>
+    </div>
+    <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png" alt="Engage">
+        <h3>Engage Readers</h3>
+        <p>Readers can like, share, and comment on your stories.</p>
+    </div>
+    <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/992/992700.png" alt="Discover">
+        <h3>Discover Ideas</h3>
+        <p>Explore new perspectives and trending topics from others.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 BlogHere | Crafted using Spring Boot & Thymeleaf</p>
+</footer>
+</body>
+</html>

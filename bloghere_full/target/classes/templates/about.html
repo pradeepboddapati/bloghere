@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About - BlogHere</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 40px;
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        p {
+            line-height: 1.6;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>BlogHere</h1>
+    <nav>
+        <a th:href="@{/home}">Home</a>
+        <a th:href="@{/about}">About</a>
+        <a th:href="@{/topics}">Topics</a>
+        <a th:href="@{/logout}">Logout</a>
+    </nav>
+</header>
+
+<main>
+    <h2>About BlogHere</h2>
+    <p>
+        Welcome to <strong>BlogHere</strong> — a simple and powerful platform to share your thoughts,
+        write articles, and connect with others.
+    </p>
+
+    <p>
+        This project was built using <strong>Spring Boot</strong> and <strong>Thymeleaf</strong> for the backend,
+        and it focuses on simplicity and clean design. You can register, log in, and start blogging in minutes.
+    </p>
+
+    <p>
+        Our mission is to make blogging fun, minimal, and accessible for everyone.
+    </p>
+
+    <hr>
+
+    <h3>Meet the Creator</h3>
+    <p>
+        Developed by <strong>Pradeep</strong> with passion for web development and technology.
+        The app is constantly evolving, and new features will be added soon.
+    </p>
+</main>
+
+<footer>
+    <p>© 2025 BlogHere. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
